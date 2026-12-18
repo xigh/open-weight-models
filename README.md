@@ -81,6 +81,8 @@ This excludes Llama 4 multimodal (EU exclusion), Qwen 3.6 Plus (closed-source), 
 | [Mistral Medium 3.5 128B](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B) | Mistral AI | 128B | 128B | Dense + Pixtral vision | 256K | 🔴 **Modified MIT** (revenue cap) | First Mistral merged flagship: Medium 3.1 + Magistral + Devstral 2 unified, configurable `reasoning_effort` |
 | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Alibaba | 27B | 27B | Dense hybrid (3:1 Gated DeltaNet / Gated Attention) + MTP, native VLM | 262K (1M YaRN) | Apache 2.0 | GPQA 89.2, LCB v6 90.3, Terminal-Bench 2.1 73.0, SWE-bench Pro 61.7 |
 | [Muse-Glimmer-30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) | Meta (MSL) | 29.6B | 29.6B | Dense, 3:1 local/global attn, ViT-G vision, DFlash drafter | 131K | Apache 2.0 | SWE-bench V 76.0, GPQA 83.5, AIME 2026 94.7, MMMU Pro 74 |
+| [K2-Horizon-32B](https://huggingface.co/IFM/K2-Horizon-32B) | IFM (MBZUAI) | 32B | 32B | Dense | 512K | Apache 2.0 | GPQA 82.8, Terminal-Bench 2.1 62.6, HLE 25.2 (no tools) |
+| [K2-Horizon-MoVA-36B-A4B](https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B) | IFM (MBZUAI) | 4B | 36B | MoE + MoVA (Mixture-of-Value Attention) | 512K | Apache 2.0 | GPQA 80.8, Terminal-Bench 2.1 58.6, HLE 25.2 (no tools) |
 | [Kolibri-1](https://huggingface.co/Aleph-Alpha/Kolibri-1-BF16) | Aleph Alpha | 3.46B | 78B | MoE (384 experts, top-6), 4:1 SWA/global | 262K (1M extrapolated) | Apache 2.0 | GPQA 84.8, MMLU-Pro 80.1, AIME 2026 96.7, LCB v6 85.1, RULER 1M 63.2 (base) — BF16 card |
 | [Raon-1-mini-preview](https://huggingface.co/KRAFTON/Raon-1-mini-preview) | Krafton | 4.3B | 28.8B | Hybrid MoE (Raon Delta Attention 3:1 NoPE MLA, mHC) | 262K | Apache 2.0 (gated) | GPQA 84.3, MMLU-Pro 76.5, AIME 2026 93.3, LCB v6 81.6, SWE-bench V 70.8 |
 | [Nemotron 3.5 Super-VL](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | NVIDIA | 12B | 120B | Mamba-2/Transformer MoE + MTP, C-RADIO vision | 1M | OpenMDW-1.1 | GPQA 89.52, LCB v6 88.22, SWE-bench V 71.10, Terminal-Bench 2.1 60.67 |
@@ -203,11 +205,14 @@ Graduate-level questions in physics, chemistry, biology. Designed to be unsolvab
 | [Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) | 84.3 | 31B |
 | [Raon-1-mini-preview](https://huggingface.co/KRAFTON/Raon-1-mini-preview) | 84.3 | 4.3B |
 | [Muse-Glimmer-30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) | 83.5 (AA) | 29.6B |
+| [K2-Horizon-32B](https://huggingface.co/IFM/K2-Horizon-32B) | 82.8 | 32B |
 | [Gemma 4 26B-A4B](https://huggingface.co/google/gemma-4-26B-A4B-it) | 82.3 | 3.8B |
 | [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | 81.7 | 9B |
 | [GPT-OSS-120B](https://huggingface.co/openai/GPT-OSS-120B) | 80.9 | 5.1B |
+| [K2-Horizon-MoVA-36B-A4B](https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B) | 80.8 | 4B |
 | [GLM-4.5-Air](https://huggingface.co/zai-org/GLM-4.5) | 75.0 | 12B |
 | [Nemotron 3 Nano](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16) | 73.0 | 3.5B |
+| [K2 Think V2](https://huggingface.co/IFM/K2-Think-V2) | 72.98 | 70B |
 | [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-128K) | 71.2 | 6B |
 | [MiniCPM5-2B](https://huggingface.co/openbmb/MiniCPM5-2B) | 70.2 (AA) | 2.5B |
 | [Llama 3.3 70B](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | 50.5 | 70B |
