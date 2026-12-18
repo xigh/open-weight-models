@@ -94,6 +94,7 @@ utter-project = "EuroLLM"
 PleIAs = "Pleias"
 lightonai = "LightOn"
 Aleph-Alpha = "Aleph Alpha"
+IFM = "IFM (MBZUAI)"
 
 # Derivatives kept on purpose (exceptions to "root models only"): shown in
 # their own section of ROOTS.md with their lineage. Same key format as [ignore].
